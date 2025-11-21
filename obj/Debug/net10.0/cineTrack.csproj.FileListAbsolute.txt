@@ -1,0 +1,14 @@
+C:\C#\cineTrack\bin\Debug\net10.0\cineTrack.exe
+C:\C#\cineTrack\bin\Debug\net10.0\cineTrack.deps.json
+C:\C#\cineTrack\bin\Debug\net10.0\cineTrack.runtimeconfig.json
+C:\C#\cineTrack\bin\Debug\net10.0\cineTrack.dll
+C:\C#\cineTrack\bin\Debug\net10.0\cineTrack.pdb
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.AssemblyInfoInputs.cache
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.AssemblyInfo.cs
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.csproj.CoreCompileInputs.cache
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.dll
+C:\C#\cineTrack\obj\Debug\net10.0\refint\cineTrack.dll
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.pdb
+C:\C#\cineTrack\obj\Debug\net10.0\cineTrack.genruntimeconfig.cache
+C:\C#\cineTrack\obj\Debug\net10.0\ref\cineTrack.dll
